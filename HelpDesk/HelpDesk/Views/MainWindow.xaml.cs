@@ -1,6 +1,8 @@
-﻿using HelpDesk.Models;
+﻿using HelpDesk.Data;
+using HelpDesk.Models;
 using System;
 using System.Collections.Generic;
+using System.Data.SqlClient;
 using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
@@ -18,40 +20,149 @@ namespace HelpDesk.Views
         {
             InitializeComponent();
 
-            tickets = new List<Ticket>
+            SafeLoadTickets();
+
+            try
             {
-                new Ticket
-                {
-                    Id = 1,
-                    Category = "Сеть",
-                    Description = "Нет доступа в Интернет",
-                    Priority = "Высокий",
-                    Status = "Новая",
-                    CreatedAt = DateTime.Now
-                },
+                LoadStatuses();
+            }
+            catch (SqlException)
+            {
+                // Если база недоступна, в списке остаётся только пункт "Все"
+                StatusComboBox.Items.Clear();
+                StatusComboBox.Items.Add("Все");
+                StatusComboBox.SelectedIndex = 0;
+            }
+        }
 
-                new Ticket
+        private void TestDatabaseConnection()
+        {
+            try
+            {
+                using (SqlConnection connection = Database.GetConnection())
                 {
-                    Id = 2,
-                    Category = "ПО",
-                    Description = "Не запускается Microsoft Word",
-                    Priority = "Средний",
-                    Status = "В работе",
-                    CreatedAt = DateTime.Now
-                },
+                    connection.Open();
 
-                new Ticket
-                {
-                    Id = 3,
-                    Category = "Оборудование",
-                    Description = "Не работает принтер",
-                    Priority = "Низкий",
-                    Status = "Выполнена",
-                    CreatedAt = DateTime.Now
+                    MessageBox.Show(
+                        "Подключение к базе данных выполнено успешно.",
+                        "HelpDesk",
+                        MessageBoxButton.OK,
+                        MessageBoxImage.Information);
                 }
-            };
+            }
+            catch (SqlException ex)
+            {
+                MessageBox.Show(
+                    "Ошибка подключения к SQL Server:\n" + ex.Message,
+                    "HelpDesk",
+                    MessageBoxButton.OK,
+                    MessageBoxImage.Error);
+            }
+        }
+
+        private void LoadTickets()
+        {
+            tickets = new List<Ticket>();
+
+            string sql = @"
+                SELECT
+                    t.Id,
+                    t.UserId,
+                    t.CategoryId,
+                    c.Name AS Category,
+                    t.Description,
+                    t.PriorityId,
+                    p.Name AS Priority,
+                    t.StatusId,
+                    s.Name AS Status,
+                    t.AssignedUserId,
+                    t.CreatedAt,
+                    t.UpdatedAt
+                FROM Tickets t
+                INNER JOIN Categories c ON t.CategoryId = c.Id
+                INNER JOIN Priorities p ON t.PriorityId = p.Id
+                INNER JOIN Statuses s ON t.StatusId = s.Id
+                ORDER BY t.Id DESC;";
+
+            using (SqlConnection connection = Database.GetConnection())
+            using (SqlCommand command = new SqlCommand(sql, connection))
+            {
+                connection.Open();
+
+                using (SqlDataReader reader = command.ExecuteReader())
+                {
+                    while (reader.Read())
+                    {
+                        Ticket ticket = new Ticket
+                        {
+                            Id = Convert.ToInt32(reader["Id"]),
+                            UserId = Convert.ToInt32(reader["UserId"]),
+                            CategoryId = Convert.ToInt32(reader["CategoryId"]),
+                            Category = reader["Category"].ToString(),
+                            Description = reader["Description"].ToString(),
+                            PriorityId = Convert.ToInt32(reader["PriorityId"]),
+                            Priority = reader["Priority"].ToString(),
+                            StatusId = Convert.ToInt32(reader["StatusId"]),
+                            Status = reader["Status"].ToString(),
+                            CreatedAt = Convert.ToDateTime(reader["CreatedAt"])
+                        };
+
+                        if (reader["AssignedUserId"] != DBNull.Value)
+                            ticket.AssignedUserId = Convert.ToInt32(reader["AssignedUserId"]);
+
+                        if (reader["UpdatedAt"] != DBNull.Value)
+                            ticket.UpdatedAt = Convert.ToDateTime(reader["UpdatedAt"]);
+
+                        tickets.Add(ticket);
+                    }
+                }
+            }
 
             ShowTickets(tickets);
+        }
+
+        private void SafeLoadTickets()
+        {
+            try
+            {
+                LoadTickets();
+            }
+            catch (SqlException ex)
+            {
+                TicketsDataGrid.ItemsSource = null;
+
+                MessageBox.Show(
+                    "Не удалось загрузить заявки из базы данных.\n\n" +
+                    "Проверьте SQL Server, имя базы и строку подключения.\n\n" +
+                    ex.Message,
+                    "Ошибка базы данных",
+                    MessageBoxButton.OK,
+                    MessageBoxImage.Error);
+            }
+        }
+
+        private void LoadStatuses()
+        {
+            StatusComboBox.Items.Clear();
+            StatusComboBox.Items.Add("Все");
+
+            string sql = "SELECT Name FROM Statuses ORDER BY Id";
+
+            using (SqlConnection connection = Database.GetConnection())
+            using (SqlCommand command = new SqlCommand(sql, connection))
+            {
+                connection.Open();
+
+                using (SqlDataReader reader = command.ExecuteReader())
+                {
+                    while (reader.Read())
+                    {
+                        StatusComboBox.Items.Add(reader["Name"].ToString());
+                    }
+                }
+            }
+
+            StatusComboBox.SelectedIndex = 0;
         }
 
         private void ShowTickets(List<Ticket> list)
@@ -70,10 +181,9 @@ namespace HelpDesk.Views
             string searchText = SearchTextBox.Text.Trim().ToLower();
 
             string status = "Все";
-            ComboBoxItem selectedStatus = StatusComboBox.SelectedItem as ComboBoxItem;
-            if (selectedStatus != null)
+            if (StatusComboBox.SelectedItem != null)
             {
-                status = selectedStatus.Content.ToString();
+                status = StatusComboBox.SelectedItem.ToString();
             }
 
             var result = tickets

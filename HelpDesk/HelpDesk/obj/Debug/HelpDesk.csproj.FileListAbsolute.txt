@@ -1,44 +1,44 @@
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\bin\Debug\HelpDesk.exe.config
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\bin\Debug\HelpDesk.exe
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\bin\Debug\HelpDesk.pdb
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.AssemblyReference.cache
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\Views\LoginWindow.baml
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\Views\MainWindow.baml
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\Views\TicketCreateWindow.baml
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\Views\TicketEditWindow.baml
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\Views\LoginWindow.g.cs
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\Views\MainWindow.g.cs
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\Views\TicketCreateWindow.g.cs
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\Views\TicketEditWindow.g.cs
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\App.g.cs
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\HelpDesk_MarkupCompile.cache
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\HelpDesk_MarkupCompile.lref
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\App.baml
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\HelpDesk.g.resources
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\HelpDesk.Properties.Resources.resources
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.GenerateResource.cache
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.CoreCompileInputs.cache
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\HelpDesk.exe
-D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР8\HelpDesk\HelpDesk\obj\Debug\HelpDesk.pdb
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\bin\Debug\HelpDesk.exe.config
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\bin\Debug\HelpDesk.exe
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\bin\Debug\HelpDesk.pdb
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.AssemblyReference.cache
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\Views\LoginWindow.baml
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\Views\MainWindow.baml
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\Views\TicketCreateWindow.baml
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\Views\TicketEditWindow.baml
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\Views\LoginWindow.g.cs
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\Views\MainWindow.g.cs
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\Views\TicketCreateWindow.g.cs
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\Views\TicketEditWindow.g.cs
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\App.g.cs
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\HelpDesk_MarkupCompile.cache
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\HelpDesk_MarkupCompile.lref
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\App.baml
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\HelpDesk.g.resources
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\HelpDesk.Properties.Resources.resources
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.GenerateResource.cache
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.CoreCompileInputs.cache
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\HelpDesk.exe
-C:\Users\Vlad\Downloads\Telegram Desktop\HelpDesk (2)\HelpDesk\HelpDesk\obj\Debug\HelpDesk.pdb
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\bin\Debug\HelpDesk.exe.config
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\bin\Debug\HelpDesk.exe
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\bin\Debug\HelpDesk.pdb
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.AssemblyReference.cache
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\Views\LoginWindow.baml
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\Views\MainWindow.baml
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\Views\TicketCreateWindow.baml
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\Views\TicketEditWindow.baml
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\Views\LoginWindow.g.cs
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\Views\MainWindow.g.cs
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\Views\TicketCreateWindow.g.cs
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\Views\TicketEditWindow.g.cs
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\App.g.cs
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\HelpDesk_MarkupCompile.cache
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\HelpDesk_MarkupCompile.lref
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\App.baml
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\HelpDesk.g.resources
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\HelpDesk.Properties.Resources.resources
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.GenerateResource.cache
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.CoreCompileInputs.cache
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\HelpDesk.exe
+D:\Работы по колледжу\Флешка\Учебная практика 401 Аферов А. А\ПР10\HelpDesk\HelpDesk\obj\Debug\HelpDesk.pdb
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\bin\Debug\HelpDesk.exe.config
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\bin\Debug\HelpDesk.exe
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\bin\Debug\HelpDesk.pdb
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.AssemblyReference.cache
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\Views\LoginWindow.baml
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\Views\MainWindow.baml
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\Views\TicketCreateWindow.baml
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\Views\TicketEditWindow.baml
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\Views\LoginWindow.g.cs
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\Views\MainWindow.g.cs
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\Views\TicketCreateWindow.g.cs
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\Views\TicketEditWindow.g.cs
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\App.g.cs
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\HelpDesk_MarkupCompile.cache
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\HelpDesk_MarkupCompile.lref
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\App.baml
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\HelpDesk.g.resources
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\HelpDesk.Properties.Resources.resources
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.GenerateResource.cache
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\HelpDesk.csproj.CoreCompileInputs.cache
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\HelpDesk.exe
+C:\Users\Vlad\Downloads\Telegram Desktop\10\10ПРHelpDesk\HelpDesk\HelpDesk\obj\Debug\HelpDesk.pdb

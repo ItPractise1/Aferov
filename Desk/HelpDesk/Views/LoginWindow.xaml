@@ -1,0 +1,66 @@
+<Window x:Class="HelpDesk.Views.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="HelpDesk — Авторизация"
+        Height="400"
+        Width="450"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+
+    <Grid Margin="30">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="15"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="25"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="HelpDesk"
+                   FontSize="28"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"/>
+
+        <TextBlock Grid.Row="1"
+                   Text="Войдите в систему, чтобы работать с заявками"
+                   FontSize="13"
+                   Opacity="0.7"
+                   Margin="0,5,0,0"
+                   HorizontalAlignment="Center"/>
+
+        <TextBlock Grid.Row="3"
+                   Text="Логин"
+                   FontSize="14"/>
+
+        <TextBox x:Name="LoginTextBox"
+                 Grid.Row="4"
+                 Height="32"
+                 FontSize="14"/>
+
+        <TextBlock Grid.Row="6"
+                   Text="Пароль"
+                   FontSize="14"/>
+
+        <PasswordBox x:Name="PasswordInput"
+                     Grid.Row="7"
+                     Height="32"
+                     FontSize="14"/>
+
+        <Button x:Name="LoginButton"
+                Grid.Row="9"
+                Content="Войти"
+                Width="130"
+                HorizontalAlignment="Center"
+                Style="{StaticResource PrimaryButtonStyle}"
+                Click="LoginButton_Click"/>
+
+    </Grid>
+
+</Window>
